@@ -44,6 +44,7 @@ fdev_id,fdev_name
 128667674,BankiAmphibiousLeather
 128049210,BasicMedicines
 128049212,BasicNarcotics
+129046168,Bastnasite
 128667065,BastSnakeGin
 128049234,BattleWeapons
 128049165,Bauxite
@@ -91,12 +92,15 @@ fdev_id,fdev_name
 128049222,CropHarvesters
 128672294,Cryolite
 128672432,CrystallineSpheres
+129045961,CuratedCommodity
 128672811,DamagedEscapePod
 128667062,DamnaCarapaces
 128682049,DataCore
 128667073,DeltaPhoenicisPalms
 128667058,DeuringasTruffles
+129046169,Deuterium
 128673875,DiagnosticSensor
+129046175,Diamond
 128672131,DiplomaticBag
 128667714,DisoMaCorn
 128049238,DomesticAppliances
@@ -142,6 +146,8 @@ fdev_id,fdev_name
 128049226,HazardousEnvironmentSuits
 128673868,HeatsinkInterlink
 128049220,HeliostaticFurnaces
+129046166,Helium
+129046167,Helium3
 128667052,HelvetitjPearls
 128667019,HIP10175BushMeat
 128667033,HIP118311Swarm
@@ -160,6 +166,7 @@ fdev_id,fdev_name
 128049169,Indium
 128673855,InsulatingMembrane
 128673874,IonDistributor
+129046165,Iridium
 128672776,Jadeite
 128668017,JaquesQuinentianStill
 128667683,JaradharrePuzzlebox
@@ -195,6 +202,7 @@ fdev_id,fdev_name
 128922517,M_TissueSample_Fluid
 128922519,M_TissueSample_Nerves
 128922518,M_TissueSample_Soft
+129046177,Magnesite
 128673869,MagneticEmitterCoil
 128049223,MarineSupplies
 128672316,MasterChefs
@@ -233,6 +241,7 @@ fdev_id,fdev_name
 128049236,NonLethalWeapons
 128672125,OccupiedCryoPod
 128667057,OchoengChillies
+129046172,Olivine
 128667029,OnionHead
 128672812,OnionHeadA
 128673069,OnionHeadB
@@ -247,6 +256,7 @@ fdev_id,fdev_name
 128667708,PantaaPrayerSticks
 128667701,PavonisEarGrubs
 128049209,PerformanceEnhancers
+129046173,PericlaseDunite
 128672126,PersonalEffects
 128672431,PersonalGifts
 128049233,PersonalWeapons
@@ -264,6 +274,7 @@ fdev_id,fdev_name
 128049669,ProgenitorCells
 128682052,ProhibitedResearchMaterials
 128672297,Pyrophyllite
+129046171,QuartzPyroxenite
 128673865,RadiationBaffle
 128667047,RajukruStoves
 128667063,RapaBaoSnakeSkins
@@ -273,6 +284,7 @@ fdev_id,fdev_name
 128924325,Rhodplumsite
 128049227,Robotics
 128924333,RockforthFertiliser
+129046176,Ruby
 128667082,RusaniOldSmokey
 128049163,Rutile
 128922786,S6_TissueSample_Cells
@@ -285,6 +297,7 @@ fdev_id,fdev_name
 128673847,Samarium
 128667076,SanumaMEAT
 128671443,SAP8CoreContainer
+129046174,Sapphire
 128667671,SaxonWine
 128672132,ScientificResearch
 128672133,ScientificSamples
@@ -342,6 +355,7 @@ fdev_id,fdev_name
 128672121,TheHuttonMug
 128672308,ThermalCoolingUnits
 128672301,Thorium
+129046170,Thortveitite
 128667066,ThrutisCream
 128667695,TiegfriesSynthSilk
 128672163,TimeCapsule
