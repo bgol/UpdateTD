@@ -291,6 +291,9 @@ upgrade_id,name,class,rating,ship
 128662527,Frame Shift Wake Scanner,0,C,
 128662526,Frame Shift Wake Scanner,0,D,
 128662525,Frame Shift Wake Scanner,0,E,
+129051858,FSD Destabiliser Mine Launcher,1,I,
+129051857,FSD Destabiliser Mine Launcher,2,I,
+129051859,FSD Destabiliser Mine Launcher,3,I,
 128666676,Fuel Scoop,1,A,
 128666668,Fuel Scoop,1,B,
 128666660,Fuel Scoop,1,C,
@@ -447,6 +450,8 @@ upgrade_id,name,class,rating,ship
 128066549,Hatch Breaker Limpet Controller,7,C,
 128066548,Hatch Breaker Limpet Controller,7,D,
 128066547,Hatch Breaker Limpet Controller,7,E,
+129055874,Heat Efficient Power Plant,5,A,
+129055873,Heat Efficient Power Plant,6,A,
 128049519,Heat Sink Launcher,0,I,
 129044377,Heavy Duty Module Reinforcement Package,5,D,
 129045429,High-Yield Enzyme Missile Rack,2,B,
@@ -545,6 +550,8 @@ upgrade_id,name,class,rating,ship
 128666725,Missile Rack,2,B,
 128891602,Missile Rack,3,A,
 129041074,Mk II Agile Boost Thrusters,5,A,
+129055284,Mk II Cargo Rack,5,D,
+129051593,Mk II Cargo Rack,6,D,
 129034963,Mk II Cargo Rack,7,D,
 129034964,Mk II Cargo Rack,8,D,
 129039228,Mk II Gravity Optimised Thrusters,7,A,
@@ -735,10 +742,13 @@ upgrade_id,name,class,rating,ship
 128049488,Rail Gun,1,D,
 128049489,Rail Gun,2,B,
 129045433,Rapid Phase Multi-Cannon,2,E,
+129055876,Rapid Plasma Accelerator,3,B,
 128837858,Recon Limpet Controller,1,E,
 128841592,Recon Limpet Controller,3,E,
 128841593,Recon Limpet Controller,5,E,
 128841594,Recon Limpet Controller,7,E,
+128957860,Refined AX Missile Rack,2,?,
+128957861,Refined AX Missile Rack,3,?,
 128666700,Refinery,1,A,
 128666696,Refinery,1,B,
 128666692,Refinery,1,C,
@@ -789,6 +799,7 @@ upgrade_id,name,class,rating,ship
 128793116,Research Limpet Controller,1,E,
 128671346,Retributor Beam Laser,1,E,
 128732552,Rocket Propelled FSD Disruptor,2,B,
+129051856,Scanner Scrambler,0,F,
 128049492,Seeker Missile Rack,1,B,
 128049493,Seeker Missile Rack,2,B,
 128049494,Seeker Missile Rack,3,A,
@@ -1019,6 +1030,12 @@ upgrade_id,name,class,rating,ship
 128049367,Mirrored Surface Composite,1,I,Anaconda
 128049368,Reactive Surface Composite,1,I,Anaconda
 128049365,Reinforced Alloy,1,I,Anaconda
+129046028,Lightweight Alloy,1,C,Anaconda Mk II
+129046027,Mk II Ablative Lightweight Alloys,1,C,Anaconda Mk II
+129046030,Mk II Ablative Military Grade Composite,1,A,Anaconda Mk II
+129046031,Mk II Ablative Mirrored Surface Composite,1,A,Anaconda Mk II
+129046032,Mk II Ablative Reactive Surface Composite,1,A,Anaconda Mk II
+129046029,Mk II Ablative Reinforced Alloys,1,B,Anaconda Mk II
 128049304,Lightweight Alloy,1,I,Asp Explorer
 128049306,Military Grade Composite,1,I,Asp Explorer
 128049307,Mirrored Surface Composite,1,I,Asp Explorer
@@ -1055,6 +1072,13 @@ upgrade_id,name,class,rating,ship
 129031234,Mirrored Surface Composite,1,I,Cobra Mk V
 129031235,Reactive Surface Composite,1,I,Cobra Mk V
 129031232,Reinforced Alloy,1,I,Cobra Mk V
+129055283,Emissions Sink Stabiliser,2,F,Copperhead
+129051872,Lightweight Alloy,1,C,Copperhead
+129051855,Manifest Scan Neutraliser,0,E,Copperhead
+129051874,Military Grade Composite,1,A,Copperhead
+129051875,Mirrored Surface Composite,1,A,Copperhead
+129051876,Reactive Surface Composite,1,A,Copperhead
+129051873,Reinforced Alloy,1,B,Copperhead
 129031322,Lightweight Alloy,1,I,Corsair
 129031324,Military Grade Composite,1,I,Corsair
 129031325,Mirrored Surface Composite,1,I,Corsair
